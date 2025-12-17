@@ -1,0 +1,3 @@
+/home/diac/private/mlir-aie/programming_examples/basic/matrix_multiplication/single_core/_build/CMakeFiles/single_core.dir
+/home/diac/private/mlir-aie/programming_examples/basic/matrix_multiplication/single_core/_build/CMakeFiles/edit_cache.dir
+/home/diac/private/mlir-aie/programming_examples/basic/matrix_multiplication/single_core/_build/CMakeFiles/rebuild_cache.dir

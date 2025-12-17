@@ -1,0 +1,10 @@
+all:
+{
+  id_code = 0x14ca8093
+  extended_id_code = 0x01
+  image
+  {
+    name=aie_image, id=0x1c000000
+    { type=cdo file=/home/diac/private/mlir-aie/programming_examples/basic/matrix_multiplication/whole_array/build/aie_512x512x512_32x32x32_4c.mlir.prj/aie_cdo_elfs.bin file=/home/diac/private/mlir-aie/programming_examples/basic/matrix_multiplication/whole_array/build/aie_512x512x512_32x32x32_4c.mlir.prj/aie_cdo_init.bin file=/home/diac/private/mlir-aie/programming_examples/basic/matrix_multiplication/whole_array/build/aie_512x512x512_32x32x32_4c.mlir.prj/aie_cdo_enable.bin }
+  }
+}
